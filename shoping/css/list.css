@@ -1,0 +1,260 @@
+@font-face {
+    font-family: 'icomoon';
+    src: url('fonts/icomoon.eot?1vta5f');
+    src: url('fonts/icomoon.eot?1vta5f#iefix') format('embedded-opentype'),
+        url('fonts/icomoon.ttf?1vta5f') format('truetype'),
+        url('fonts/icomoon.woff?1vta5f') format('woff'),
+        url('fonts/icomoon.svg?1vta5f#icomoon') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+.nav {
+    overflow: hidden;
+}
+
+.sk {
+    position: absolute;
+    border-left: 1px solid #c81523;
+    padding: 3px 0 0 14px;
+    left: 190px;
+    top: 40px;
+    height: 47px;
+}
+
+.sk_list {
+    float: left;
+}
+
+.sk_list ul li {
+    float: left;
+}
+
+.sk_list ul li a {
+    display: block;
+    padding: 0 30px;
+    font-size: 16px;
+    color: #000;
+    line-height: 47px;
+    font-weight: 700;
+}
+
+.sk_con {
+    float: left;
+}
+
+.sk_con ul li {
+    float: left;
+}
+
+.sk_con ul li a {
+    position: relative;
+    display: block;
+    padding: 0 20px;
+    font-size: 14px;
+    color: #666;
+    line-height: 49px;
+    /* 行高大于高度可以让文字偏下一点 */
+    font-weight: 400;
+}
+
+.sk_con ul li a:hover {
+    color: #c81523;
+}
+
+.sk_con ul li:last-child a::after {
+    position: absolute;
+    font-family: 'icomoon';
+    content: '';
+    /* 这会使图标垂直居中 */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.sk_container .sk_hd {
+    position: relative;
+    height: 120px;
+    margin-bottom: 15px;
+}
+
+.sk_container .sk_hd img {
+    width: 100%;
+    height: 100%;
+}
+
+.sk_container .sk_hd .over_text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.sk_container .sk_hd .over_text h3 {
+    position: relative;
+    font-size: 24px;
+    color: #c81523;
+    padding-left: 12px;
+    height: 32px;
+    line-height: 32px;
+}
+
+.sk_container .sk_hd .over_text h3::before {
+    font-family: 'icomoon';
+    display: inline-block;
+    position: absolute;
+    content: '';
+    /* 垂直对齐 */
+    vertical-align: middle;
+    font-size: 20px;
+    left: 48px;
+    top: 50%;
+    transform: translateY(-50%);
+    /* 垂直居中图标 */
+    color: #c81523;
+}
+
+.sk_container .sk_hd .over_text p {
+    font-size: 14px;
+    color: #000;
+}
+
+.sk_bd ul li {
+    float: left;
+    overflow: hidden;
+    height: 460px;
+    width: 290px;
+    margin-right: 13px;
+    border: 1px solid transparent;
+    background-color: #fff;
+}
+
+.sk_bd ul li:nth-child(4n) {
+    margin-right: 0;
+}
+
+.sk_bd ul li:hover {
+    border: 1px solid #c81523;
+}
+
+.sk_bd ul li img {
+    width: 100%;
+    height: 300px;
+}
+
+.sk_bd ul li p {
+    font-size: 14px;
+    color: #8c8c8c;
+    margin: 4px 0px;
+    padding: 0px 10px;
+}
+
+.price {
+    padding: 0px 10px;
+}
+
+.current-price {
+    color: #e60012;
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 8px;
+    /* 可选：加点间距 */
+}
+
+.original-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+
+.sales-progress {
+    padding: 0px 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    /* 文字与进度条之间的间距 */
+}
+
+.sold-percent,
+.remaining {
+    white-space: nowrap;
+    font-size: 14px;
+    color: #666;
+}
+
+.remaining .number {
+    color: #e60012;
+    font-weight: bold;
+}
+
+.progress-bar {
+    flex: 1;
+    /* 让进度条自适应宽度 */
+    height: 12px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #e53935;
+    /* 红色进度 */
+    width: calc(var(--percent) * 1%);
+    /* 根据 --percent 计算宽度 (87%) */
+    border-radius: 8px 0 0 8px;
+    position: relative;
+    z-index: 1;
+    transform: scaleX(0);
+    /* 初始状态水平缩放为0 */
+    transform-origin: left center;
+    /* 设置缩放中心点为左侧 */
+    transition: transform 0.4s ease-in-out;
+    /* 添加过渡效果 */
+}
+
+/* 使用伪元素作为悬停动画层 */
+.progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* 从左侧开始 */
+    right: 0;
+    bottom: 0;
+    background-color: #e53935;
+    /* 红色 */
+    width: 0;
+    /* 初始宽度为0 */
+    border-radius: 8px 0 0 8px;
+    transform: scaleX(0);
+    /* 初始状态水平缩放为0 */
+    transform-origin: left center;
+    /* 设置缩放中心点为左侧 */
+    transition: transform 0.4s ease-in-out;
+    /* 添加过渡效果 */
+    z-index: 0;
+    /* 确保动画层在原始进度条下方 */
+    opacity: 0;
+    /* 初始状态完全透明 */
+}
+
+/* 鼠标悬停时触发展示 */
+.progress-bar:hover .progress-fill {
+    transform: scaleX(1);
+    /* 悬停时缩放至100%，即显示到87% */
+}
+
+.sk_bd ul li button {
+    background-color: #e60012;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    border: none;
+    width: 100%;
+}

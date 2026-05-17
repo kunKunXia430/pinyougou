@@ -1,0 +1,599 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'icomoon';
+    src: url('fonts/icomoon.eot?9jf0f9');
+    src: url('fonts/icomoon.eot?9jf0f9#iefix') format('embedded-opentype'),
+        url('fonts/icomoon.ttf?9jf0f9') format('truetype'),
+        url('fonts/icomoon.woff?9jf0f9') format('woff'),
+        url('fonts/icomoon.svg?9jf0f9#icomoon') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.nav {
+    overflow: visible !important;
+}
+
+.w .main {
+    width: 980px;
+    height: 455px;
+    margin-top: 8px;
+    margin-left: 220px;
+}
+
+.w .main .focus {
+    float: left;
+    height: 455px;
+    width: 721px;
+}
+
+.w .main .newsflash {
+    float: right;
+    height: 455px;
+    width: 250px;
+}
+
+.news {
+    border: 1px solid #e4e4e4;
+    height: 165px;
+    font-size: 14px;
+    color: #666;
+}
+
+.news_hd {
+    height: 33px;
+    line-height: 33px;
+    padding: 0 15px;
+    border-bottom: 1px dashed #e4e4e4;
+}
+
+.news_hd h5 {
+    float: left;
+    color: #333;
+    font-size: 14px;
+}
+
+.news_hd .more {
+    float: right;
+    font-size: 12px;
+    color: #666;
+}
+
+.news_hd .more:hover {
+    color: #c81623;
+}
+
+
+.news_bd ul {
+    padding: 5px 0px;
+}
+
+.news_bd ul li {
+    height: 24px;
+    line-height: 24px;
+    padding: 0px 48px 0px 15px;
+    /* 文字超出省略号显示 */
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.news_bd ul li a {
+    color: #666;
+    font-size: 12px;
+}
+
+.news_bd ul li a:hover {
+    color: #c81623;
+}
+
+.lifeservice {
+    height: 209px;
+    /* background-color: blue; */
+    border-left: 1px solid #e4e4e4;
+}
+
+.lifeservice li {
+    float: left;
+    height: 70px;
+    width: 62.2px;
+    text-align: center;
+    border-bottom: 1px solid #e4e4e4;
+    border-right: 1px solid #e4e4e4;
+}
+
+.lifeservice li i {
+    display: inline-block;
+    height: 27px;
+    width: 21px;
+    margin-top: 15px;
+    background-color: #fff;
+    background: url(../images/icons.png) no-repeat -18px -13px;
+}
+
+.lifeservice li p {
+    font-size: 12px;
+    color: #666;
+}
+
+.bargain {
+    margin-top: 5px;
+}
+
+.bargain img {
+    display: block;
+    width: 100%;
+    height: 75px;
+}
+
+/* 今日推荐 */
+.recom {
+    height: 163px;
+    margin-top: 10px;
+    /* background-color: blue; */
+}
+
+.recom-hd {
+    float: left;
+    width: 205px;
+    height: 163px;
+    text-align: center;
+    padding-top: 30px;
+    background-color: #5c5251;
+}
+
+.recom-hd p {
+    font-size: 14px;
+    color: #fff;
+}
+
+.recom-bd {
+    float: left;
+    height: 163px;
+    width: 993px;
+    background-color: #ebebeb;
+}
+
+.recom-bd ul li {
+    position: relative;
+    width: 248px;
+    height: 163px;
+    float: left;
+    padding: 10px 20px;
+    /* background-image: url(../upload/one.png) no-repeat center; */
+
+}
+
+.recom-bd ul li:last-child::after {
+    display: none;
+}
+
+/* 用伪元素画竖线 */
+.recom-bd ul li::after {
+    content: "";
+    /* 必须写，伪元素才会显示 */
+    position: absolute;
+    top: 0;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 144px;
+    background-color: #999;
+}
+
+/* 猜你喜欢 */
+.wyl {
+    height: 20px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    line-height: 20px;
+}
+
+.wyl .le {
+    float: left;
+    font-size: 18px;
+    color: #333;
+}
+
+.wyl .ri {
+    float: right;
+    color: #666;
+    font-size: 12px;
+    margin-right: 20px;
+}
+
+.wyl .ri::after {
+    content: '\e901';
+    font-family: 'icomoon';
+    font-size: 12px;
+    color: #666;
+}
+
+.wyl .ri:hover {
+    color: #c81623;
+}
+
+.wyl .ri:hover::after {
+    color: #c81623;
+}
+
+.like {
+    border: 1px solid #ededed;
+    height: 231px;
+    background-color: #fff;
+}
+
+.like ul li {
+    float: left;
+    width: 199px;
+    height: 231px;
+}
+
+.like ul li img {
+    margin-top: 10px;
+    margin-left: 17px;
+    width: 160px;
+    height: 141px;
+}
+
+.like ul li .title-bd {
+    width: 168px;
+    height: 65px;
+    border-right: 1px solid #ededed;
+    margin-top: 4px;
+    margin-left: 35px;
+
+    /* 文字区域和图片间距 */
+}
+
+.like ul li:last-child .title-bd {
+    border-right: none;
+}
+
+.like ul li .title-bd .product-title {
+    float: left;
+    width: 120px;
+    color: #666;
+    font-size: 12px;
+    /* 核心：强制两行 */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    /* 控制显示 2 行 */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* 超出显示 ... */
+}
+
+.like ul li .title-bd .product-title:hover {
+    color: #c81623;
+}
+
+.like ul li .title-bd .product-price {
+    color: #df3033;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 3px;
+}
+
+/* 电梯 */
+/* 家用电器 */
+.floor .jiadian .box_hd {
+    height: 30px;
+    margin-top: 30px;
+    border-bottom: 2px solid #c81623;
+}
+
+.floor .jiadian .box_hd h3 {
+    float: left;
+    color: #c81623;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.floor .jiadian .box_hd .tab_list {
+    float: right;
+}
+
+.floor .tab_list ul li {
+    position: relative;
+    float: left;
+    height: 15px;
+    line-height: 15px;
+    /* border-right: 1px solid #666; */
+    padding: 0 15px;
+}
+
+.floor .tab_list ul li::after {
+    position: absolute;
+    content: '';
+    width: 1px;
+    height: 15px;
+    background-color: #666;
+    right: 0;
+    top: 0;
+}
+
+.floor .tab_list ul li:last-child::after {
+    display: none;
+}
+
+.floor .tab_list ul li a {
+    color: #666;
+    font-size: 12px;
+}
+
+.floor .tab_list ul li a:hover {
+    color: #c81623;
+}
+
+/* tab栏切换 */
+.floor .box_bd {
+    height: 361px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9f9f9;
+    font-size: 14px;
+}
+
+.box_bd .table_content .tab_list_item {
+    height: 360px;
+}
+
+.box_bd .table_content .tab_list_item div {
+    float: left;
+}
+
+.col_210 {
+    width: 210px;
+    height: 100%;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.col_329 {
+    width: 329px;
+    height: 100%;
+    text-align: left;
+    background-color: #aed6d8;
+}
+
+.col_221 {
+    width: 221px;
+    height: 100%;
+    border-right: 1px solid #ededed;
+    border-bottom: 1px solid #ededed;
+    background-color: #fff;
+}
+
+.col_219 {
+    width: 219px;
+    height: 100%;
+    background-color: #fff;
+}
+
+.col_210 ul {
+    margin-left: 12px;
+}
+
+.col_210 ul li {
+    float: left;
+    width: 85px;
+    height: 34px;
+    border-bottom: 1px solid #f9f9f9;
+    line-height: 34px;
+    /* background-color: yellow; */
+}
+
+.col_210 ul li:nth-child(even) {
+    margin-left: 12px;
+}
+
+.col_210 ul li a:hover {
+    color: #c81623;
+}
+
+.col_210 ul li a {
+    color: #666;
+    font-size: 12px;
+}
+
+.col_210 a img {
+    height: 196px;
+    width: 152px;
+    margin-top: 15px;
+}
+
+.col_329 a {
+    display: flex;
+    flex-direction: column;
+    padding-left: 30px;
+    /* 依然有效 */
+    box-sizing: border-box;
+}
+
+.col_329 a h3 {
+    margin-top: 40px;
+    height: 20px;
+    width: 255px;
+    font-size: 18px;
+    color: #86b7bd;
+    margin-bottom: 7px;
+    /* 用 margin 代替 h4 的独立 margin-top */
+}
+
+.col_329 a h4 {
+    height: 15px;
+    width: 255px;
+    font-size: 16px;
+    color: #86b7bd;
+    margin: 0 0 10px 0;
+    /* 调整间距 */
+}
+
+.col_329 a img {
+    margin-top: 35px;
+    margin-left: 20px;
+    height: 165px;
+    width: 213px;
+}
+
+.col_221 .one {
+    position: relative;
+    width: 221px;
+    height: 180px;
+    padding-left: 20px;
+    border-bottom: 1px solid #ededed;
+}
+
+.col_221 .one h4 {
+    text-align: left;
+    margin-top: 27px;
+    font-size: 16px;
+    color: #000;
+}
+
+.col_221 .one h3 {
+    text-align: left;
+    color: #e82633;
+    font-size: 14px;
+}
+
+.col_221 .one img {
+    position: absolute;
+    right: 3px;
+    bottom: 0px;
+}
+
+.col_221 .two {
+    position: relative;
+    width: 221px;
+    height: 180px;
+    padding-left: 20px;
+}
+
+.col_221 .two h4 {
+    text-align: left;
+    margin-top: 24px;
+    font-size: 16px;
+    color: #000;
+}
+
+.col_221 .two h3 {
+    text-align: left;
+    color: #e82633;
+    font-size: 14px;
+}
+
+.col_221 .two img {
+    position: absolute;
+    right: 3px;
+    bottom: 0px;
+}
+
+.col_221 .three {
+    position: relative;
+    height: 100%;
+}
+
+.col_221 .three a {
+    display: block;
+    height: 100%;
+}
+
+.col_221 .three h3 {
+    text-align: center;
+    color: #000;
+    margin-top: 72px;
+    margin-left: 45px;
+    font-size: 18px;
+}
+
+.col_221 .three h4 {
+    text-align: center;
+    color: #999999;
+    margin-top: 8px;
+    margin-left: 32px;
+    font-size: 16px;
+}
+
+.col_221 .three img {
+    position: absolute;
+    left: 24px;
+    bottom: 53px;
+}
+
+.col_219 .four {
+    position: relative;
+    padding-left: 17px;
+    height: 180px;
+    width: 219px;
+    border-bottom: 1px solid #ededed;
+    border-right: 1px solid #ededed;
+
+}
+
+.col_219 .four h3 {
+    margin-top: 24px;
+    font-size: 16px;
+    color: #000;
+}
+
+.col_219 .four h4 {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #e60012;
+}
+
+.col_219 .four img {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+
+.col_219 .five {
+    position: relative;
+    padding-left: 17px;
+    height: 180px;
+    width: 219px;
+    border-bottom: 1px solid #ededed;
+    border-right: 1px solid #ededed;
+    overflow: hidden;
+}
+
+.col_219 .five h4 {
+    margin-top: 24px;
+    font-size: 16px;
+    color: #000;
+}
+
+.col_219 .five h3 {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #e60012;
+}
+
+.col_219 .five img {
+    position: absolute;
+    bottom: -15px;
+    right: -8px;
+}
